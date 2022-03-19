@@ -5,7 +5,7 @@
 ## Documentation
 
 * [What Ductwork Does](https://github.com/gniftygnome/ductwork/wiki/How-to-Place-Ducts)
-* How to Place Ducts
+* [How to Place Ducts](https://github.com/gniftygnome/ductwork/wiki/How-to-Place-Ducts)
 * Known Limitations
 
 ## Tips and Recipes
