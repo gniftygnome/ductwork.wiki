@@ -13,6 +13,7 @@ Peruse below for some possibly-helpful details and examples...
 ## Tips and Recipes
 
 * [Efficiency](https://github.com/gniftygnome/ductwork/wiki/Efficiency)
+* [Throughput](https://github.com/gniftygnome/ductwork/wiki/Horizontal-Throughput)
 * [Sorters](https://github.com/gniftygnome/ductwork/wiki/Sorters)
 * [Damper Clock](https://github.com/gniftygnome/ductwork/wiki/RS-NOR-Latch-Damper-Clock)
 * [Selective Composter](https://github.com/gniftygnome/ductwork/wiki/Selective-Composter)
