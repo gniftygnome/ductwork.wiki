@@ -7,3 +7,4 @@
 
 ## Known Quirks and Defects
 * Ductwork blocks only guarantee stable interaction with Minecraft Hoppers and other mods implementing the [Coordinated Cooldown](https://github.com/gniftygnome/cooldown-coordinator) interface.  There is currently no other way to reliably coordinate item movement cooldowns with other mods.
+* GniftyGnome is not a designer or graphic artist or anything like that by trade.  If you don't like the way the Ductwork blocks look ... maybe you are?
