@@ -6,4 +6,4 @@
 * Ductwork systems do not move items any faster than Item Hopper systems.  This ensures Ductwork interacts reliably and predictably with Hoppers.
 
 ## Known Quirks and Defects
-* Ductwork blocks only guarantee stable interaction with other Minecraft Hoppers and other mods implementing the [Coordinated Cooldown](https://github.com/gniftygnome/cooldown-coordinator) interface.  There is currently no other way to reliably coordinate item movement cooldowns with other mods.
+* Ductwork blocks only guarantee stable interaction with Minecraft Hoppers and other mods implementing the [Coordinated Cooldown](https://github.com/gniftygnome/cooldown-coordinator) interface.  There is currently no other way to reliably coordinate item movement cooldowns with other mods.
