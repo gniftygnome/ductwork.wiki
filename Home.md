@@ -2,6 +2,8 @@
 
 # Welcome to the Ductwork wiki!
 
+Peruse below for some possibly-helpful details and examples...
+
 ## Documentation
 
 * [What Ductwork Does](https://github.com/gniftygnome/ductwork/wiki/What-Ductwork-Does)
@@ -11,5 +13,5 @@
 ## Tips and Recipes
 
 * [Efficiency](https://github.com/gniftygnome/ductwork/wiki/Efficiency)
-* Sorters
+* [Sorters](https://github.com/gniftygnome/ductwork/wiki/Sorters)
 * 
