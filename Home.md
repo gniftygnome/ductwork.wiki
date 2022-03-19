@@ -6,7 +6,7 @@
 
 * [What Ductwork Does](https://github.com/gniftygnome/ductwork/wiki/What-Ductwork-Does)
 * [How to Place Ducts](https://github.com/gniftygnome/ductwork/wiki/How-to-Place-Ducts)
-* [Known Limitations]
+* [Known Limitations](https://github.com/gniftygnome/ductwork/wiki/Known-Limitations)
 
 ## Tips and Recipes
 
