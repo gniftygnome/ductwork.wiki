@@ -10,6 +10,6 @@
 
 ## Tips and Recipes
 
-* Efficiency
+* [Efficiency](https://github.com/gniftygnome/ductwork/wiki/Efficiency)
 * Sorters
 * 
