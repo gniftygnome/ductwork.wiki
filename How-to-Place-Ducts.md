@@ -1,6 +1,4 @@
 
-# How to Place Ducts
-
 ## Literally how does it work?
 
 Placement of Ductwork blocks works a lot like placement of Minecraft Item Hoppers.  Point at the block the Ductwork block should deliver items to and place the Ductwork block.  The Ductwork block will be "facing" the side of the block you were pointing at.  This determines in which direction the Ductwork block will move items (the direction it is "facing").
