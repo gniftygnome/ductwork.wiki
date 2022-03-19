@@ -7,7 +7,7 @@ Ductwork is intended to be more space efficient than Hoppers in many situations 
 
 Ductwork blocks always try transfer API methods first (where available) before using Minecraft inventory methods.  Given the transfer API is an abstraction layer when handling Inventories, and also its use of transactions, this is likely a little less efficient.  In my opinion, the small sacrifice of efficiency is worth the probable increase in cross-mod compatibility as more transfer mods start to use and implement the API.
 
-## Efficiency Joke
+## "My Kid is Perfect" Joke
 
 You will probably still also use Hoppers!  Not everything is just automatically better with Ductwork:
 ![furnace implementation](https://github.com/gniftygnome/ductwork/raw/master/images/screenshot_furnace.png)
