@@ -4,7 +4,7 @@
 
 ## Documentation
 
-* What Ductwork Does
+* [What Ductwork Does](https://github.com/gniftygnome/ductwork/wiki/How-to-Place-Ducts)
 * How to Place Ducts
 * Known Limitations
 
