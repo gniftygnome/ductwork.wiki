@@ -2,5 +2,14 @@
 
 # Welcome to the Ductwork wiki!
 
-To whatever extent I document this thing, here is where you will find it...
+## Documentation
 
+* What Ductwork Does
+* How to Place Ducts
+* Known Limitations
+
+## Tips and Recipes
+
+* Efficiency
+* Sorters
+* 
