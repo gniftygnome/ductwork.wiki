@@ -8,6 +8,6 @@ This wiki page lists the blocks the Duct block is currently aware of and will "c
 ## Currently supported mods and blocks
 
 * All other Ductwork blocks.
-* Minecraft Item Hoppers and their derivatives (f.e. [Hopper+](https://github.com/Flytre/hplus/)).  This is anything oriented via a ```HopperBlock.FACING``` property.
-* The [Basalt Crusher](https://github.com/gniftygnome/basalt-crusher/) mod's Gravel Mill block (which will push Sand from its output into Duct blocks).
-* [Duct](https://github.com/BRForgers/Ducts/) mod Ducts.
+* Minecraft Item Hoppers and their derivatives (f.e. [Hopper+](https://github.com/Flytre/hplus/)).  This is anything oriented via a ```HopperBlock.FACING``` property.  (0.1.0)
+* The [Basalt Crusher](https://github.com/gniftygnome/basalt-crusher/) mod's Gravel Mill block (which will push Sand from its output into Duct blocks).  (0.2.1)
+* [Duct](https://github.com/BRForgers/Ducts/) mod Ducts.  (0.2.1)
