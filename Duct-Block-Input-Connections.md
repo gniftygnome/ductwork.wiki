@@ -5,7 +5,7 @@ The Duct block will "connect" to other blocks from which it expects to receive i
 
 This wiki page lists the blocks the Duct block is currently aware of and will "connect" to.  If you have another mod whose blocks you would like my mod to be aware of, please [file an issue]() and I will look into it.
 
-## Currently supported blocks or mods
+## Currently supported mods and blocks
 
 * All other Ductwork blocks.
 * Minecraft Item Hoppers and their derivatives (f.e. Hopper+).  This is anything oriented via a ```HopperBlock.FACING``` property.
