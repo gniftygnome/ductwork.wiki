@@ -34,6 +34,11 @@ remains locked.  Dampers can also be temporarily locked or unlocked by the
 player (shift-right-click on them with an empty hand), until the next time
 an adjacent block changes state.
 
+Dampers have a feature quite unlike Hoppers: when and only when a Damper is
+locked, items can be extracted through the side of the Damper.  This means
+you can easily create a system where items can be reliably diverted via a
+redstone signal, even when the Damper already has a full inventory.
+
 ### Collector
 ![collector](https://github.com/gniftygnome/ductwork/raw/master/images/screenshot_collector.png)
 
