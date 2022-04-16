@@ -46,4 +46,5 @@ inventory.
 Collector blocks suck items from the inventory or space behind them like
 a Hopper, but unlike a Hopper they can be oriented in any direction. 
 Collectors deliver items from their inventory into the block in front of
-them just like other Duct blocks.
+them just like other Duct blocks.  Redstone wire can be placed on the top
+surface of a downward-facing (T-shape) Collector block.
