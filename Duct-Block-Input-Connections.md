@@ -9,6 +9,7 @@ This wiki page lists the blocks the Duct block is currently aware of and will "c
 
 * All other Ductwork mod blocks.
 * Minecraft Item Hoppers and their derivatives.  This is anything oriented via a ```HopperBlock.FACING``` property.  (0.1.0)
+   * [Copper Hopper](https://github.com/pcal43/copper-hopper/)
    * [Golden Hoppers](https://github.com/haykam821/Golden-Hoppers/)
    * [Hopper+](https://github.com/Flytre/hplus/)
    * Probably more I don't know about yet...
