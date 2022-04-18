@@ -17,6 +17,7 @@ This wiki page lists the blocks the Duct block is currently aware of and will "c
 * The [Basalt Crusher](https://github.com/gniftygnome/basalt-crusher/) mod's Gravel Mill block (which will push Sand from its output into Duct blocks).  (0.2.1)
 * [Ducts](https://github.com/BRForgers/Ducts/) mod Ducts.  (0.2.1)
 * [OmniHopper](https://github.com/enjarai/OmniHopper) mod OmniHoppers.  (0.2.2)
+* Flytre's [Pipe](https://github.com/Flytre/Pipe/) mod Item Pipes and Fast Pipes.  (0.2.3)
 
 ## Examples
 
