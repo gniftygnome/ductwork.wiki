@@ -21,7 +21,7 @@ To cycle through the output orientations of a Ductwork block, use the block whil
 ## Primary Settings
 ### Duct
 
-The Duct block's primary setting is the direction the duct moves items.  In other words, if you sneak-click a Duct which is facing West, it will reverse and instead be facing East.  This only impacts the Duct block you clicked, not the entire sequence of Ducts.
+The Duct block's primary setting is the direction the Duct moves items.  In other words, if you sneak-click a Duct which is facing West, it will reverse and instead be facing East.  This only impacts the Duct block you clicked, not the entire sequence of Ducts.
 
 ### Damper
 
