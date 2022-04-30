@@ -8,7 +8,7 @@ Ductwork blocks have two methods of immersive configuraiton which allow the bloc
 
 ### (1) Reconfigure primary setting
 
-This option adjusts whatever is considered to be the main setting of the block.  The main setting varies depending on the type of Ductwork block being reconfigured.  See the Primary Settings section below for details.
+This option adjusts whatever is considered to be the main setting of the block.  The main setting varies depending on the type of Ductwork block being reconfigured.  See the [Primary Settings] section below for details.
 
 To reconfigure a Ductwork block, sneak and use (by default this is right mouse click) the block with your primary hand empty.
 
