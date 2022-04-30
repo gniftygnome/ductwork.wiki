@@ -6,13 +6,13 @@ This documentation is for the upcoming Ductwork 0.3.0 release.
 
 Ductwork blocks have two methods of immersive configuraiton which allow the blocks to be reconfigured without menu interactions.
 
-1. Reconfigure primary setting
+### (1) Reconfigure primary setting
 
 This option adjusts whatever is considered to be the main setting of the block.  The main setting varies depending on the type of Ductwork block being reconfigured.  See the Primary Settings section below for details.
 
 To reconfigure a Ductwork block, sneak and use (by default this is right mouse click) the block with your primary hand empty.
 
-2. Adjust output orientation
+### (2) Adjust output orientation
 
 You can rotate through the available output orientations of the block as a quicker alternative to breaking and re-placing it.  This also helps a lot with things like placing an upward-facing duct right on the floor.
 
