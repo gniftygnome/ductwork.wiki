@@ -9,5 +9,7 @@ Ductwork blocks always try transfer API methods first (where available) before u
 
 ## "My Kid is Perfect"
 
+(This was only true until version 0.3.0.  My kid really is perfect now...)
+
 You will probably still also use Hoppers!  Not everything is just automatically better with Ductwork:
 ![furnace implementation](https://github.com/gniftygnome/ductwork/raw/master/images/screenshot_furnace.png)
