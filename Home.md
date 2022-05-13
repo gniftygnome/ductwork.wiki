@@ -7,6 +7,7 @@ Peruse below for some possibly-helpful details and examples...
 ## Documentation
 
 * [What Ductwork Does](https://github.com/gniftygnome/ductwork/wiki/What-Ductwork-Does)
+* [Ductwork mod Configuration](https://github.com/gniftygnome/ductwork/wiki/Ductwork-mod-Configuration)
 * [How to Place Ducts](https://github.com/gniftygnome/ductwork/wiki/How-to-Place-Ducts)
 * [Configuring Ductwork Blocks](https://github.com/gniftygnome/ductwork/wiki/Configuring-Ductwork-Blocks)
 * [Duct block Input Connections](https://github.com/gniftygnome/ductwork/wiki/Duct-Block-Input-Connections)
