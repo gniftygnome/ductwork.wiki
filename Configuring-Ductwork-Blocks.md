@@ -1,12 +1,11 @@
-# NOT YET
-
-This documentation is for the upcoming Ductwork 0.3.0 release.
 
 ## Immersive Configuration
 
 Ductwork blocks have two methods of immersive configuraiton which allow the blocks to be reconfigured without menu interactions.
 
 ### (1) Reconfigure primary setting
+
+Note: the primary setting can only be changed if Ductwork is not running in Vanilla Parity mode on the server.
 
 This option adjusts whatever is considered to be the primary setting of the block.  The primary setting varies depending on the type of Ductwork block being reconfigured.  See the [Primary Settings](#primary-settings) section below for details.
 
