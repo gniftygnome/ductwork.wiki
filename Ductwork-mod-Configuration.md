@@ -13,6 +13,12 @@ Enabling this setting does not modify or break any existing (already-placed) Duc
 
 This option causes Ductwork blocks to bypass opening the menu of other Ductwork blocks when they are "used" on the other Ductwork block.  Instead, the Ductwork block will be placed (as if the player had been sneaking).  This can be very convenient when placing long runs of Ducts, but it overrides expected Minecraft behavior, so it is disabled by default.  This option may become a client option in the future.
 
+### Cheaper Ductwork Blocks
+
+When this option is enabled and the server is restarted, different recipes will be loaded for Ductwork blocks.  The cheaper recipes use quite a bit (about nine times) less iron.  This option can be very useful for servers or modpacks that prevent the creation of iron farms.
+
 ## Client Options
 
-(none at this time)
+### Ductwork Orientation Indicators
+
+This optional resource pack can be enabled in Minecraft's "Resource Packs" menu.  It adds a black arrow facing the direction of item movement to the ducts so it is easier to see which direction items will move through the ducts.  The resource pack can be enabled and disabled without restarting the game.
