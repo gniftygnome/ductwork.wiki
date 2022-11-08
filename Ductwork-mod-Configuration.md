@@ -21,4 +21,4 @@ When this option is enabled and the server is restarted, different recipes will 
 
 ### Ductwork Orientation Indicators
 
-This optional resource pack can be enabled in Minecraft's "Resource Packs" menu.  It adds a black arrow facing the direction of item movement to the ducts so it is easier to see which direction items will move through the ducts.  The resource pack can be enabled and disabled without restarting the game.
+This built-in optional resource pack can be enabled in Minecraft's "Resource Packs" menu.  It adds a black arrow facing the direction of item movement to the ducts so it is easier to see which direction items will move through the ducts.  The resource pack can be enabled and disabled without restarting the game.
