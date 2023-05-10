@@ -22,3 +22,4 @@ Peruse below for some possibly-helpful details and examples...
 * [Damper Clock](https://github.com/gniftygnome/ductwork/wiki/RS-NOR-Latch-Damper-Clock)
 * [Selective Composter](https://github.com/gniftygnome/ductwork/wiki/Selective-Composter)
 * [Damper Splitter](https://github.com/gniftygnome/ductwork/wiki/Damper-Splitter)
+* [Waterloggable Ducts](https://github.com/gniftygnome/ductwork/wiki/Waterloggable-Ducts)
